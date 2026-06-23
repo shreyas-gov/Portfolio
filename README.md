@@ -1,16 +1,70 @@
-# React + Vite
+# 🚀 Shreyas Govalkar Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and visually engaging personal portfolio website built with **React** and **Vite**. This portfolio showcases my projects, technical skills, education, and contact information through a clean, interactive, and professional user experience.
 
-Currently, two official plugins are available:
+## 🌟 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* 🎨 Modern and responsive design
+* ⚛️ Built with React and Vite
+* 👨‍💻 Interactive Hero section with profile image
+* 📝 About Me section
+* 🛠️ Skills showcase
+* 💼 Featured Projects section
+* 📬 Contact form integration
+* 📱 Mobile-friendly layout
+* ✨ Smooth animations and polished UI
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* React Icons
+* Supabase
 
-## Expanding the ESLint configuration
+## 📂 Featured Projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🎵 BandVerse
+
+A platform that empowers musicians to showcase their talent, connect with fellow artists, discover jam partners, find performance opportunities, and build a sustainable career in music.
+
+### 🎮 GameHub Shop
+
+A modern e-commerce website for gaming accessories featuring a responsive interface, product listings, and an engaging shopping experience.
+
+## 📁 Project Structure
+
+```text
+src/
+├── assets/
+│   └── images/
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Skills.jsx
+│   ├── Projects.jsx
+│   ├── Contact.jsx
+│   └── Footer.jsx
+├── App.jsx
+├── main.jsx
+└── supabase.js
+```
+
+## 📬 Contact
+
+* **Name:** Shreyas Govalkar
+* **Email:** [shreyas.govalkar80@gmail.com](mailto:shreyas.govalkar80@gmail.com)
+* **Location:** Vasai East, Maharashtra, India
+* **GitHub:** https://github.com/shreyas-gov
+* **LinkedIn:** https://www.linkedin.com/in/shreyas-govalkar-56966230a
+
+## 📄 License
+
+This project is open for learning, inspiration, and personal use. Feel free to fork, customize, and use it as a reference for your own portfolio.
+
+---
+
+⭐ If you found this project helpful, consider giving it a star on GitHub!
